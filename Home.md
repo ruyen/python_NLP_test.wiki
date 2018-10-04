@@ -3,5 +3,5 @@
 --- 
 ### LDA와 HDP  
 ### 텐스플로우 : RNN과 LSTM 
-https://github.com/ruyen/python_NLP_test/wiki/Home/_history
+
     
